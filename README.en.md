@@ -37,7 +37,7 @@ yourself (see "Deploy" below).
 
 ## Requirements
 
-- Node.js 24 or higher (current LTS)
+- Node.js 24 or higher (Docker uses Node.js 26 LTS)
 - An Old Dragon account (olddragon.com.br)
 - OAuth application Client ID and Client Secret
 
